@@ -3,7 +3,6 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import sharp from 'sharp';
 
-const MASTER_LONG_EDGE = 3200;
 const WEBP_QUALITY = 88;
 const MIN_WEB_BYTES = 2 * 1024 * 1024;
 const SOURCE_EXTENSIONS = new Set(['.jpg', '.jpeg', '.png']);
@@ -17,17 +16,8 @@ function formatBytes(bytes) {
 }
 
 async function encodeWebp(inputPath, options = {}) {
-  let pipeline = sharp(inputPath, { failOn: 'warning' }).autoOrient();
-  if (options.longEdge) {
-    pipeline = pipeline.resize({
-      width: options.longEdge,
-      height: options.longEdge,
-      fit: 'inside',
-      withoutEnlargement: true,
-      kernel: 'lanczos3'
-    });
-  }
-  return pipeline
+  return sharp(inputPath, { failOn: 'warning' })
+    .autoOrient()
     .webp({
       quality: options.quality ?? WEBP_QUALITY,
       alphaQuality: 90,
@@ -168,20 +158,19 @@ export async function optimizePhotos(rootDirectory = process.cwd(), options = {}
 
     let output;
     for (const settings of [
-      { longEdge: MASTER_LONG_EDGE },
       {},
       { quality: 95 },
       { quality: 100 }
     ]) {
       const candidate = await encodeWebp(job.inputPath, settings);
-      if (candidate.data.length >= MIN_WEB_BYTES) {
+      if (candidate.data.length >= MIN_WEB_BYTES && candidate.data.length < inputBytes) {
         output = candidate;
         break;
       }
     }
 
     if (!output) {
-      log('  WebP would fall below 2 MB even at maximum quality; keeping the original unchanged.');
+      log('  WebP would fall below 2 MB (or exceed original size) even at maximum quality; keeping the original unchanged.');
       continue;
     }
     encoded.push({ ...job, inputBytes, output });

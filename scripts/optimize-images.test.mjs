@@ -26,8 +26,8 @@ describe('photo optimizer', () => {
     await mkdir(contentDirectory, { recursive: true });
 
     const imagePath = path.join(imageDirectory, 'photo.JPG');
-    const width = 2400;
-    const height = 1800;
+    const width = 3600;
+    const height = 2400;
     const pixels = randomFillSync(Buffer.allocUnsafe(width * height * 3));
     await sharp(pixels, { raw: { width, height, channels: 3 } })
       .jpeg({ quality: 100 })
