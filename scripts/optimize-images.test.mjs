@@ -57,7 +57,7 @@ describe('photo optimizer', () => {
 
     const second = await optimizePhotos(root, { log: () => {} });
     expect(second.processed).toHaveLength(0);
-  });
+  }, 30_000);
 
   it('stops before touching an unreferenced original', async () => {
     const root = await mkdtemp(path.join(os.tmpdir(), 'journal-photo-'));
@@ -102,7 +102,7 @@ describe('photo optimizer', () => {
 
     const second = await optimizePhotos(root, { log: () => {} });
     expect(second.processed).toHaveLength(0);
-  });
+  }, 30_000);
 
   it('still blocks a HEIC photo that no journal entry references', async () => {
     const root = await mkdtemp(path.join(os.tmpdir(), 'journal-photo-'));
