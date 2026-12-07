@@ -1,6 +1,6 @@
 # Angelica's Photographic Journal
 
-一个按年份维护、从新到旧阅读的静态摄影时间日志。网站使用 Astro 构建并由 GitHub Pages 发布；日常更新不需要修改前端代码。
+一个按年份维护、从新到旧阅读的静态摄影时间日志。网站使用 Astro 构建，通过 GitHub Actions 自动发布至 Cloudflare Pages（[`https://blog.expn.tech/`](https://blog.expn.tech/)，旧址 `Baizhi-Angelica.github.io` 保留自动跳转）；日常更新不需要修改前端代码。
 
 ## 发布一篇日志
 

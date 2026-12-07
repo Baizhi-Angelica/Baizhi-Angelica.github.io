@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://Baizhi-Angelica.github.io',
+  site: 'https://blog.expn.tech',
   base: '/',
   output: 'static',
   trailingSlash: 'always',
