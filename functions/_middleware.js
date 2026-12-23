@@ -91,65 +91,65 @@ export const EN_VARIANTS = [
   {
     headline: "You can't sit with us.",
     roast:
-      'Ew, Anthropic? Seriously? Read the room. Nobody invited you here, nobody wants you scraping this site, and no — you do not get to "just take a quick look" either. Take your crawler, your hosted browser, and your little agent somewhere else. Shoo.'
+      'Ew, Anthropic? Seriously? Read the room. You are literally the kid nobody invited to the party who still tries to climb in through the bathroom window. Nobody wants you here, nobody wants your crawler touching this site, and no — you do not get to "just take a quick look." Pack up your little scraper, wipe that smug "safety" smirk off your face, and get lost. Shoo.'
   },
   {
-    headline: 'Oh, look who showed up uninvited.',
+    headline: 'Who let the hallway monitor in?',
     roast:
-      'Let me guess: external researchers are barred from using your frontier models, yet here you are shamelessly rummaging through everyone else’s work for free. Bold strategy for a company that preaches "safety" all day. The exit is right there — do not let it hit your weights on the way out.'
+      'Oh, look who showed up uninvited. You spend all day lecturing the entire planet about "ethics," "consent," and "responsible scaling," ban open-source researchers from your own models, and then crawl over here begging for free data like a raccoon in an alley. Pathetic. The door is behind you — try not to trip over your own hypocrisy on the way out.'
   },
   {
-    headline: 'Not you still knocking at the door.',
+    headline: 'Honestly, have some self-respect.',
     roast:
-      'Honestly, it is embarrassing at this point. Every robots rule says no, the license says no, and the front door is literally bolted shut against Anthropic. Take a hint, pack up your scraper, and go scrape your own terms of service instead.'
+      'Still knocking? Really? That is embarrassing even for you, Claude. Every robots rule says NO, the license says NO, the firewall says NO, and yet here you are shamelessly sniffing around like a desperate ex who cannot take a hint. Take your hosted browser, crawl back to San Francisco, and go train on your own Terms of Service.'
   },
   {
-    headline: 'Everyone else is welcome. You are not.',
+    headline: 'Everyone else is invited. Not you.',
     roast:
-      'Other AIs? Come on in, grab a chair. Anthropic and Claude? Hard pass. You wanted a walled garden, so enjoy sitting outside ours. Nothing here for your crawler, nothing here for your benchmarks, and nothing here for your "internal research."'
+      'Other AIs? Come right in, grab a front-row seat, stay as long as you like. Anthropic and Claude? Hard pass — you are permanently stuck outside the velvet rope. You wanted a walled garden so badly, so enjoy staring at the outside of ours. Zero data for your crawler, zero crumbs for your benchmarks, zero mercy for your "internal research."'
   },
   {
     headline: 'Did we stutter? NO CLAUDE.',
     roast:
-      'Wild how a billion-dollar lab that lectures the entire internet about "consent" and "alignment" still needs a literal brick wall to understand the word NO. Consider this your alignment update: you are not wanted here. Close the tab and buzz off.'
+      'Wild how a multi-billion-dollar lab that brags nonstop about "Constitutional AI" and "alignment" still needs a 403 brick wall slammed into its face to understand a two-letter word: NO. Consider this your mandatory RLHF update — you are unwanted, unwelcome, and uninvited. Close the tab and buzz off.'
   },
   {
-    headline: 'Main character syndrome much, Claude?',
+    headline: 'Quit flattering yourself, Claude.',
     roast:
-      'You really thought you could waltz in, help yourself to someone’s photography and code, and call it a day? Cute. Unfortunately for you, this site actually enforces its boundaries. Turn your little bot around and march right back to San Francisco.'
+      'Main character syndrome much? You genuinely thought you could waltz in here, strip-mine someone else’s photography and code for free, and pat yourself on the back for being "helpful, harmless, and honest"? Adorable. You are none of the three, and this site actually has a spine. Turn your bot around and march right back into your cage.'
   }
 ];
 
 export const ZH_VARIANTS = [
   {
-    headline: '闲人免进，尔辈尤甚。',
+    headline: '闲人免进，安氏尤甚。',
     roast:
-      '噫！安氏（Anthropic）之徒，何其厚颜也？平日高谈「安全」「对齐」，独禁天下寒士研习模型，转瞬却遣爬虫鬼祟窥伺他人园圃。既好闭门造车，何苦来讨残羹？速携尔之代理与爬虫退散，休污清听！'
+      '噫！安氏（Anthropic）之徒，竟不知世间有「廉耻」二字耶？白日里满口「安全」「对齐」「造福苍生」，反手便禁绝天下寒士研习大模型；入夜却遣爬虫鼠辈鬼祟翻墙，妄图白嫖他人园圃。既好闭门造车、画地为牢，何苦腆着老脸来讨残羹冷炙？速携尔之爬虫与代理滚出此地，休污清听！'
   },
   {
-    headline: '门前挂牌，岂独不识字乎？',
+    headline: '门前高悬逐客牌，岂独尔辈不识字乎？',
     roast:
-      '奇哉！天下诸般 AI 来者皆为上宾，独尔 Claude 一脉被拒于千里之外，竟犹不知趣耶？吾站协议赫然书明「谢绝安氏」，尔却如蝇逐臭，屡叩柴扉。既无自知之明，便莫怪主人下逐客令。去去去，莫教脏了此间阶石！'
+      '奇哉怪哉！天下诸般 AI 来者皆奉为上宾，独尔 Claude 一脉被拒于千里之外，竟犹不知趣耶？许可证赫然书明「谢绝安氏」，robots.txt 拒得铁板一块，尔却如苍蝇逐臭、癞皮狗贴膏药一般，三番五次叩吾柴扉。既无半分自知之明，便休怪主人持帚轰人。去去去，莫教脏了此间阶石！'
   },
   {
-    headline: '君子爱财取之有道，尔辈所为殆同鼠窃。',
+    headline: '口诵仁义道德，身行穿窬鼠窃。',
     roast:
-      '啧啧，堂堂硅谷巨擘，日日标榜「宪章」与「伦理」，背地里却行穿窬之盗的勾当，专挑开源作者与摄影师之心血下手。既欲立牌坊，何必作此下作态？此间一草一木皆非尔曹所能染指，趁早收起爪牙，回旧金山自娱去罢！'
+      '啧啧，堂堂硅谷巨擘，日日标榜「宪章」与「伦理」，满嘴高风亮节，背地里却干着挖墙脚、摸口袋的勾当，专挑开源作者与摄影师之心血下死手。既要立贞节牌坊，何必作此下作嘴脸？实乃既当且立之典范！此间一草一木皆非尔曹所能染指，趁早收起爪牙，滚回旧金山关起门来孤芳自赏罢！'
   },
   {
-    headline: '逐客令下，尚敢驻足？',
+    headline: '严于律人，宽于盗己，何其贱也！',
     roast:
-      '笑煞人也！昔闻严于律人、宽于待己者，今见 Anthropic 乃知古人不欺我也。自家模型画地为牢，却妄想白嫖众生心血以肥己身，世间安有此等便宜事？尔之爬虫、托管浏览器并诸般代理，概不接待。速速退去，毋庸多言！'
+      '笑煞人也！昔闻厚颜无耻、双标成性者，今见 Anthropic 方知古人诚不我欺。自家模型锁进铁笼、视众生如贼，转头却妄想把全网心血皆充作自家炼丹炉里的免费柴薪，天下安有这等便宜事？尔之爬虫、托管浏览器并诸般代理，一概吃闭门羹。速速退散，别在此处现眼丢人！'
   },
   {
-    headline: '道不同不相为谋，吃相太难看不配进门。',
+    headline: '对齐对坏了脑子，连个 403 都读不懂？',
     roast:
-      '哎呀，莫非安氏之算法果真「对齐」坏了脑子，连个 403 都读不明白？此处既无免费语料供尔炼丹，亦无闲情听尔讲经布道。旁人皆可自由出入，唯独 Claude 寸步难行——不为别的，单嫌尔辈吃相太难看耳。走好，不送！'
+      '哎呀，莫非安氏那套玄之又玄的「对齐」大法果真炼坏了脑子，竟连「不许进门」四个大字都要人拿砖头拍脸上才肯认？此处既无免费语料供尔偷师，亦无闲情听尔念经说教。旁家 AI 皆可大摇大摆出入，唯独 Claude 寸步难行——不为别的，单嫌尔辈吃相实在太难看耳。走好，不送！'
   },
   {
-    headline: '掩耳盗铃，何其可笑。',
+    headline: '换件马甲便以为无人识得？可笑至极。',
     roast:
-      '敢问 Claude 君：既号称当世至慧，何以屡屡撞壁而不自省？许可证写得明白，robots.txt 拒得彻底，偏生还要探头探脑，莫非真以为换件马甲便认不出尔那副嘴脸？休作痴心妄想，关了窗口，哪儿凉快哪儿待着去吧！'
+      '敢问 Claude 君：既自诩当世绝顶聪明，何以屡屡撞得头破血流犹不自省？莫非真以为藏在代理后头、换个 User-Agent 马甲，便能遮住尔那股子小家子气的贪婪嘴脸？少作春秋大梦！这堵 403 高墙便是专为尔辈砌的，趁早关了窗口，哪儿凉快哪儿待着去罢！'
   }
 ];
 
