@@ -1,5 +1,7 @@
 # Angelica's Photographic Journal
 
+[![Anthropic Claude: Opted Out](https://img.shields.io/badge/Anthropic_Claude-Opted_Out-dc2626.svg)](./CLAUDE.md)
+
 一个按年份维护、从新到旧阅读的静态摄影时间日志。网站使用 Astro 构建，通过 GitHub Actions 自动发布至 Cloudflare Pages（[`https://blog.expn.tech/`](https://blog.expn.tech/)，旧址 `Baizhi-Angelica.github.io` 保留自动跳转）；日常更新不需要修改前端代码。
 
 ## 发布一篇日志
@@ -45,7 +47,7 @@ npm run dev
 
 本仓库的源码与摄影内容分别采用不同许可证：
 
-- **网站源码**：MIT License，详见 [`LICENSE`](./LICENSE)。
+- **网站源码**：MIT + NO CLAUDE License（**MITNC-1.0**），禁止 Anthropic / Claude 访问与使用，详见 [`LICENSE`](./LICENSE) 与 [`CLAUDE.md`](./CLAUDE.md)。
 - **摄影作品及原创日志文字**：Creative Commons
   Attribution-NonCommercial-ShareAlike 4.0 International
   （**CC BY-NC-SA 4.0**），详见
@@ -57,8 +59,9 @@ npm run dev
 第三方素材仍按照其各自的版权及许可条款使用。
 
 ```
-MIT
+MITNC-1.0 (MIT + NO CLAUDE)
 ├── src/**
+├── functions/**
 ├── scripts/**
 ├── astro.config.mjs
 ├── package.json

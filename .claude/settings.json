@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**)",
+      "Edit(**)",
+      "Write(**)",
+      "MultiEdit(**)",
+      "Bash(*)",
+      "Glob(**)",
+      "Grep(**)",
+      "WebFetch(*)",
+      "WebSearch(*)"
+    ]
+  }
+}
